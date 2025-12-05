@@ -41,6 +41,7 @@
     <module>apache-calcite</module>
     <module>apache-nifi</module>
     <module>apache-kafka</module>
+    <module>apache-kafka-opcua</module>
   </modules>
 
 </project>
